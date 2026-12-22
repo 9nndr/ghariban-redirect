@@ -1,7 +1,7 @@
 'use strict';
 // Keeps the old ghariban-chat.onrender.com links alive: 301 to the blog's short URL.
 const http = require('http');
-const TARGET = process.env.TARGET || 'https://anirblog.onrender.com';
+const TARGET = process.env.TARGET || 'https://anir-blog.onrender.com';
 
 const server = http.createServer((req, res) => {
   let path = '/';
