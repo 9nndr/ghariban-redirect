@@ -1,0 +1,9 @@
+{
+  "name": "ghariban-redirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "301 redirect from the old ghariban-chat URL to the blog short URL",
+  "main": "redirect.js",
+  "scripts": { "start": "node redirect.js" },
+  "engines": { "node": ">=18" }
+}
